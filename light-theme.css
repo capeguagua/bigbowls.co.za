@@ -1,0 +1,46 @@
+/* Big Bowls light theme — shared across Home, November, December and Menu. */
+:root {
+  --bg: #ffffff;
+  --panel: #fffaf5;
+  --gold: #956327;
+  --text: #251e19;
+  --white: #251e19;
+  --muted: #62584e;
+  --line: #e8ded3;
+}
+html, body { background: #fff !important; color: #251e19 !important; }
+header, .topbar { background: #fff !important; border-color: #e8ded3 !important; }
+.logo img { width: 230px; max-height: 82px; }
+.topbar .brand { width: 235px; }
+nav a, .navigation a { color: #30251c; }
+nav .active, .navigation .gold, .eyebrow, em { color: #956327 !important; }
+h1, h2, h3, .hero-refined .hero-bonus, .hero-refined .buffet-offer-label strong { color: #251e19; }
+p, .hero p:not(.eyebrow), .section-heading p:last-child, .promos p,
+.tea p, .group-offers p, .menu-desc, .menu-notice, .mini { color: #62584e !important; }
+.gallery-section, .hero, .site-main, .section, .page-panel, .menu-section,
+.food-section, .menu-scroll, .follow, .followlinks { background: #fff !important; border-color: #e8ded3 !important; }
+.promos article, .group-offers article, .menu-box, .card,
+.foodgrid .card, .menu-panel { background: #fffaf5 !important; border-color: #e8ded3 !important; }
+.tea { background: #faf5ef !important; }
+.hero-mosaic { background: #f4ebe1 !important; }
+.buffet, .promos a, .social a, .group-offers h2, .group-offers .count,
+.menu-box h3, .menu-price, .price, .hero-refined .bonus-mark { color: #956327 !important; }
+.buffet { border-color: #956327 !important; }
+.button, .btn, .menu-tab[aria-selected="true"] {
+  background: #956327 !important; border-color: #956327 !important; color: #fff !important;
+}
+.menu-tab { color: #251e19 !important; border-color: #b5a28c !important; }
+.menu-tab[aria-selected="true"] { color: #fff !important; }
+.menu-row { border-color: #e8ded3 !important; }
+.menu-name, .menu-section .menu-name { color: #251e19 !important; }
+.subcategory-nav a { background: #f6ece1 !important; color: #704b23 !important; border-color: #cbb596 !important; }
+.topbar .navigation a:hover, a:hover { color: #79501d; }
+.hero-visual:before, .hero-refined .hero-visual:before { background: linear-gradient(90deg, #fff, transparent 24%) !important; }
+footer, .footer { background: #fff !important; border-color: #e8ded3 !important; color: #62584e !important; }
+.footer .footer-address, .footer .footer-copyright { color: #62584e !important; }
+.footer .footer-icon { background: #fff !important; color: #956327 !important; border-color: #b89a70 !important; }
+/* Keep photo captions readable against their photographs. */
+.menu-photo figcaption { color: #fff !important; }
+@media (max-width:750px) {
+  .hero-visual:before, .hero-refined .hero-visual:before { background: linear-gradient(0deg,#fff,transparent 24%) !important; }
+}
